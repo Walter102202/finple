@@ -1,5 +1,23 @@
 # Finple
 
+**English** · [Español](#español)
+
+## English
+
+**🏆 Winner of Claude Impact Lab Chile 2026:** first place in Track 01 (financial inclusion) and the highest overall score of the Lab. Built by the **Knowledge Builders** team.
+
+**The problem:** about **4 million people** in Chile aged 25 to 50 fall below the minimum acceptable level of financial knowledge (Census 2024 × CAF 2023). When a bank, a pension fund, an insurer or a fintech charges them something they don't recognize, they can't tell whether it's legal or where to complain.
+
+**The solution:** Finple is an assistant they can talk to in plain words, and they can upload the contract or the bank statement. It checks the case against current Chilean laws, the financial regulator's rules (CMF) and the consumer agency's rulings (SERNAC), quotes the exact passage with its official link, says which authority to go to, and drafts the formal complaint if asked. If it can't find the verified passage, it says so instead of making one up.
+
+**Live:** [finple-alpha.vercel.app](https://finple-alpha.vercel.app)
+
+Finple talks to people in Spanish, so the rest of this README is in Spanish.
+
+---
+
+## Español
+
 Asistente conversacional que ayuda a personas comunes en Chile —sin formación financiera ni jurídica— a entender problemas con bancos, créditos, AFP, ISAPRE, fintech, fraudes o cobros que no reconocen, y a saber a qué autoridad acudir (CMF, SERNAC, SUSESO, Superintendencia de Pensiones, ANCI, SII o tribunales).
 
 **Segmento primario:** adultos 25–50 que entran a invertir digital (acciones, cripto, créditos hipotecarios) o tienen dudas sobre cobros y contratos. La brecha de literacy regulatoria alcanza a unos **4 millones de personas** en ese rango — Censo 2024 ([INE](https://censo2024.ine.gob.cl/)) × CAF *Capacidades Financieras en América Latina: Chile 2023* (55% sin nivel mínimo aceptable de conocimiento financiero).
